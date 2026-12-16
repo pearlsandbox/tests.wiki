@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h1><span>PEARL Sandbox — Test Suite</span></h1><p><strong><span>Standardized Evaluation Framework for PEARL Sandbox</span></strong></p><p><span>Welcome to the official test documentation of PEARL Sandbox.</span></p><p><span>The </span><code><span>pearlsandbox/tests</span></code><span> repository contains standardized evaluation tasks designed to test agent capabilities, tool usage, instruction following, reasoning, and compliance with sandbox boundaries.</span></p><p><span>The test suite provides a shared evaluation basis for the PEARL ecosystem.</span></p><div><hr></div><h2><span>1. Overview</span></h2><p><span>The test suite is divided into four main evaluation categories.</span></p>
+<!--StartFragment--><h1><span>PEARL Sandbox Test Suite</span></h1><p><strong><span>Standardized Evaluation Framework for PEARL Sandbox</span></strong></p><p><span>Welcome to the official test documentation of PEARL Sandbox.</span></p><p><span>The </span><code><span>pearlsandbox/tests</span></code><span> repository contains standardized evaluation tasks designed to test agent capabilities, tool usage, instruction following, reasoning, and compliance with sandbox boundaries.</span></p><p><span>The test suite provides a shared evaluation basis for the PEARL ecosystem.</span></p><div><hr></div><h2><span>1. Overview</span></h2><p><span>The test suite is divided into four main evaluation categories.</span></p>
 Category | Purpose
 -- | --
 Simple | Basic file operations and instruction following
